@@ -1,0 +1,57 @@
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  background: #f0f2f5;
+}
+
+.page-container {
+  padding: 16px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #303133;
+}
+
+.search-bar {
+  background: #fff;
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.table-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.pagination-wrap {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.status-tag {
+  &.PENDING { color: #909399; }
+  &.PICKED_UP { color: #e6a23c; }
+  &.IN_TRANSIT { color: #409eff; }
+  &.DELIVERING { color: #67c23a; }
+  &.DELIVERED { color: #67c23a; }
+  &.CANCELLED { color: #f56c6c; }
+  &.IDLE { color: #67c23a; }
+  &.AVAILABLE { color: #67c23a; }
+  &.BUSY { color: #e6a23c; }
+  &.ACTIVE { color: #67c23a; }
+  &.INACTIVE { color: #909399; }
+}
